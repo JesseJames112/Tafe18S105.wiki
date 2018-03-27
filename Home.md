@@ -1,4 +1,3 @@
-![](https://scifi.stackexchange.com/questions/19782/how-does-seeing-the-code-help-neo)
 <h1>Welcome to the Tafe18S105 wiki!</h1>
 
 <p>This is a project for ITWorks. We are now working on the Start Finance Application which we need to develop and maintain the Personal Information, Contact Details and a Shopping List. The project is developed using Microsoft Visual Studio UWP and C#, assessing to the SQLlite database</p>
